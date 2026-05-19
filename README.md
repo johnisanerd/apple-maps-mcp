@@ -1,6 +1,6 @@
 # Apple Maps MCP Server
 
-> Search Apple Maps for businesses with Apple's unique percentage ratings and aggregated reviews from Yelp and TripAdvisor.
+> Search Apple Maps businesses with Apple ratings and aggregated Yelp + TripAdvisor reviews.
 
 This is a remote MCP server that lets Claude, Cursor, ChatGPT, or any MCP client query Apple Maps directly as a tool call.
 

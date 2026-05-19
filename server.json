@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.johnisanerd/apple-maps",
   "title": "Apple Maps",
-  "description": "Search Apple Maps for businesses with Apple's unique percentage ratings and aggregated reviews from Yelp and TripAdvisor.",
+  "description": "Search Apple Maps businesses with Apple ratings and aggregated Yelp + TripAdvisor reviews.",
   "websiteUrl": "https://apify.com/johnvc/apple-maps-api?fpr=9n7kx3",
   "repository": {
     "url": "https://github.com/johnisanerd/apple-maps-mcp",
