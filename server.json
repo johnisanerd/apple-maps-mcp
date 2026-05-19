@@ -3,16 +3,24 @@
   "name": "io.github.johnisanerd/apple-maps",
   "title": "Apple Maps",
   "description": "Search Apple Maps for businesses with Apple's unique percentage ratings and aggregated reviews from Yelp and TripAdvisor.",
-  "websiteUrl": "https://apify.com/johnvc/apple-maps-api",
+  "websiteUrl": "https://apify.com/johnvc/apple-maps-api?fpr=9n7kx3",
   "repository": {
     "url": "https://github.com/johnisanerd/apple-maps-mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://apify.com/johnvc/apple-maps-api/api/mcp"
+      "url": "https://mcp.apify.com/?tools=johnvc/apple-maps-api",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token in Bearer format. Get one at https://console.apify.com/account#/integrations?fpr=9n7kx3. Optional if your client supports OAuth.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
     }
   ]
 }
